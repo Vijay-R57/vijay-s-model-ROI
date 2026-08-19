@@ -1,0 +1,28 @@
+{
+  "total_scored_pairs": 6140,
+  "sanity_checks": {
+    "nan_count": 0,
+    "inf_count": 0,
+    "range_violations": 0,
+    "zero_variance": false
+  },
+  "overall_distribution": {
+    "min": 16.23,
+    "max": 72.26,
+    "mean": 21.02,
+    "median": 20.3,
+    "std": 3.45,
+    "percentiles": {
+      "p10": 18.59,
+      "p25": 19.18,
+      "p50": 20.3,
+      "p75": 21.77,
+      "p90": 23.7,
+      "p95": 25.85
+    }
+  },
+  "category_comparison": {
+    "general_mean": 20.6,
+    "specialized_mean": 22.88
+  }
+}

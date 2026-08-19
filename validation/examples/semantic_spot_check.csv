@@ -1,0 +1,26 @@
+query_medicine,similar_medicine,cosine_similarity,therapeutic_area_match,specialty_match,semantic_assessment
+Rosu82 Plus,Rosu24 Care,0.9286200404167175,True,True,STRONG
+Rosu82 Plus,Rosu55 Care,0.8549626469612122,False,False,WEAK
+Rosu82 Plus,Rosu64 Care,0.8370252847671509,False,True,WEAK
+Rosu82 Plus,Rosu64 Care,0.8320207595825195,False,False,WEAK
+Rosu82 Plus,Dapa15 Care,0.7214479446411133,True,True,STRONG
+Azi95 Care,Azi94 Care,0.8214050531387329,False,False,WEAK
+Azi95 Care,Azi79 Care,0.8107366561889648,False,False,WEAK
+Azi95 Care,Azi16 Care,0.7755674123764038,False,False,WEAK
+Azi95 Care,Azi38 Care,0.7649093270301819,False,False,WEAK
+Azi95 Care,Napro83 Care,0.7054634094238281,True,True,STRONG
+Gluco42 Plus,Gluco14 Care,0.960883617401123,True,True,STRONG
+Gluco42 Plus,Gluco30 Care,0.7355287075042725,False,False,WEAK
+Gluco42 Plus,Azi94 Care,0.7040274739265442,True,True,STRONG
+Gluco42 Plus,Gastro45 Plus,0.6920280456542969,False,False,WEAK
+Gluco42 Plus,Azi79 Care,0.6893293261528015,True,True,STRONG
+Panto39 Care,Lora84 Care,0.793205201625824,True,True,STRONG
+Panto39 Care,Panto73 Care,0.7766066789627075,False,False,WEAK
+Panto39 Care,Panto48 Care,0.7740868330001831,False,False,WEAK
+Panto39 Care,Panto90 Care,0.7534000277519226,False,False,WEAK
+Panto39 Care,Moxi37 Plus,0.7509393692016602,True,True,STRONG
+Gastro48 Care,Napro50 Care,0.8699721097946167,True,True,STRONG
+Gastro48 Care,Napro21 Plus,0.8468246459960938,True,True,STRONG
+Gastro48 Care,Lora79 Care,0.8460524082183838,True,True,STRONG
+Gastro48 Care,Levo89 Care,0.8329570293426514,True,True,STRONG
+Gastro48 Care,Esome79 Plus,0.8263509273529053,True,True,STRONG

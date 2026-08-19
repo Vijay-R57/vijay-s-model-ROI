@@ -1,0 +1,18 @@
+{
+  "candidate_quantity_grid": [
+    0,
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+  ],
+  "total_evaluated_pairs": 10,
+  "monotonic_curves_count": 10,
+  "monotonic_percentage": 100.0,
+  "diminishing_returns_curves_count": 0,
+  "diminishing_returns_percentage": 0.0,
+  "non_monotonic_curves_count": 0,
+  "unstable_curves_count": 0
+}

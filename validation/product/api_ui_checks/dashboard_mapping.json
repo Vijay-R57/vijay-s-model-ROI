@@ -1,0 +1,23 @@
+{
+  "active_medicines_count": {
+    "ui_field": "Active Medicines",
+    "api_endpoint": "GET /medicines",
+    "response_field": "len(res_meds)",
+    "actual_value": 106218,
+    "match": true
+  },
+  "model_version": {
+    "ui_field": "Model Version Pill",
+    "api_endpoint": "GET /model-status",
+    "response_field": "governance.model_version",
+    "actual_value": "v1.0.0-validated",
+    "match": true
+  },
+  "validation_status": {
+    "ui_field": "Status Pill",
+    "api_endpoint": "GET /model-status",
+    "response_field": "governance.validation_status",
+    "actual_value": "Production Candidate",
+    "match": true
+  }
+}

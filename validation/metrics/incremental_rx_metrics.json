@@ -1,0 +1,18 @@
+{
+  "total_candidate_evaluations": 600,
+  "zero_allocation_diff_max": 0.0,
+  "negative_incremental_rx_count": 0,
+  "negative_incremental_rx_percentage": 0.0,
+  "min": 0.58,
+  "max": 13.92,
+  "mean": 7.63,
+  "median": 9.06,
+  "std": 4.53,
+  "percentiles": {
+    "p5": 0.72,
+    "p25": 2.41,
+    "p50": 9.06,
+    "p75": 11.49,
+    "p95": 13.44
+  }
+}

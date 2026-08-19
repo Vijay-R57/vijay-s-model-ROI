@@ -1,0 +1,124 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Data Quality Validation Report</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; background-color: #f8f9fa; }
+                .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+                h2 { color: #333; }
+                table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+                th { background: #007bff; color: white; text-align: left; padding: 10px; }
+            </style>
+        </head>
+        <body>
+            <div class="card">
+                <h2>Antigravity Data Quality & Integrity Report</h2>
+                <p><strong>Status:</strong> WARNING</p>
+                <p><strong>Passed:</strong> 12 / 15</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Check Name</th>
+                            <th>Status</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">PK Uniqueness: Location</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #28a745; font-weight: bold;">PASSED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Unique locations: 30/30</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">PK Uniqueness: Hospital</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #28a745; font-weight: bold;">PASSED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Unique hospitals: 180/180</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">PK Uniqueness: HCP</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #28a745; font-weight: bold;">PASSED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Unique HCPs: 5000/5000</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">PK Uniqueness: Medicine</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #dc3545; font-weight: bold;">FAILED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Unique medicines: 79/106218</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">PK Uniqueness: Rx</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #28a745; font-weight: bold;">PASSED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Unique Rx IDs: 235000/235000</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">FK Integrity: HCP -> Hospital</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #28a745; font-weight: bold;">PASSED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Invalid Hospital IDs in HCP master: 0</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">FK Integrity: Historical Rx -> HCP</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #28a745; font-weight: bold;">PASSED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Invalid HCP IDs in Rx: 0</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">FK Integrity: Historical Rx -> Medicine</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #dc3545; font-weight: bold;">FAILED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Invalid Medicine IDs in Rx: 221</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">FK Integrity: Historical Sales -> Medicine</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #dc3545; font-weight: bold;">FAILED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Invalid Medicine IDs in Sales: 221</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">FK Integrity: Sample Distribution -> HCP</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #28a745; font-weight: bold;">PASSED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Invalid HCP IDs in Samples: 0</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Numeric Validity: Non-Negative Rx Quantity</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #28a745; font-weight: bold;">PASSED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Negative Rx count: 0</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Numeric Validity: Non-Negative Sales Units</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #28a745; font-weight: bold;">PASSED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Negative sales units: 0</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Numeric Validity: Non-Negative Sample Distributed</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #28a745; font-weight: bold;">PASSED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Negative samples: 0</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Temporal Validity: Rx Dates Non-Null</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #28a745; font-weight: bold;">PASSED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Null Rx dates: 0</td>
+            </tr>
+            
+            <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Temporal Validity: Sales Dates Non-Null</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd; color: #28a745; font-weight: bold;">PASSED</td>
+                <td style="padding: 8px; border-bottom: 1px solid #ddd;">Null Sales dates: 0</td>
+            </tr>
+            
+                    </tbody>
+                </table>
+            </div>
+        </body>
+        </html>
+        

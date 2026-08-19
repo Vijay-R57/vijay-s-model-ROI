@@ -1,0 +1,124 @@
+{
+  "discovered_baseline_strategy": "Fixed sample allocation (50 samples) to top potential HCPs until inventory exhausted",
+  "total_scenarios_evaluated": 3,
+  "ai_outperforms_baseline_scenarios_count": 3,
+  "scenarios": [
+    {
+      "scenario": "Low Resource Scenario",
+      "max_inventory": 2500,
+      "max_budget": 10000.0,
+      "ai_summary": {
+        "solver_status": "OPTIMAL",
+        "total_allocated_hcps": 50,
+        "total_samples_allocated": 2500,
+        "inventory_limit": 2500,
+        "inventory_utilization_pct": 100.0,
+        "total_cost": 8750.0,
+        "budget_limit": 10000.0,
+        "budget_utilization_pct": 87.5,
+        "predicted_incremental_rx": 660.82,
+        "predicted_incremental_value": 29736.9,
+        "expected_profit": 20986.9,
+        "expected_roi": 2.3985
+      },
+      "baseline_summary": {
+        "total_allocated_hcps": 50,
+        "total_samples_allocated": 2500,
+        "total_cost": 8750.0,
+        "predicted_incremental_rx": 606.74,
+        "expected_profit": 18553.3,
+        "expected_roi": 2.1204
+      },
+      "delta_comparison": {
+        "ai_expected_profit": 20986.9,
+        "baseline_expected_profit": 18553.3,
+        "profit_improvement": 2433.6,
+        "profit_improvement_pct": 13.12,
+        "ai_incremental_rx": 660.82,
+        "baseline_incremental_rx": 606.74,
+        "rx_improvement": 54.08,
+        "ai_expected_roi_pct": 239.85,
+        "baseline_expected_roi_pct": 212.04,
+        "roi_improvement_percentage_points": 27.81
+      }
+    },
+    {
+      "scenario": "Medium Resource Scenario",
+      "max_inventory": 5000,
+      "max_budget": 20000.0,
+      "ai_summary": {
+        "solver_status": "OPTIMAL",
+        "total_allocated_hcps": 100,
+        "total_samples_allocated": 5000,
+        "inventory_limit": 5000,
+        "inventory_utilization_pct": 100.0,
+        "total_cost": 17500.0,
+        "budget_limit": 20000.0,
+        "budget_utilization_pct": 87.5,
+        "predicted_incremental_rx": 1270.31,
+        "predicted_incremental_value": 57163.95,
+        "expected_profit": 39663.95,
+        "expected_roi": 2.2665
+      },
+      "baseline_summary": {
+        "total_allocated_hcps": 100,
+        "total_samples_allocated": 5000,
+        "total_cost": 17500.0,
+        "predicted_incremental_rx": 1240.9,
+        "expected_profit": 38340.5,
+        "expected_roi": 2.1909
+      },
+      "delta_comparison": {
+        "ai_expected_profit": 39663.95,
+        "baseline_expected_profit": 38340.5,
+        "profit_improvement": 1323.45,
+        "profit_improvement_pct": 3.45,
+        "ai_incremental_rx": 1270.31,
+        "baseline_incremental_rx": 1240.9,
+        "rx_improvement": 29.41,
+        "ai_expected_roi_pct": 226.65,
+        "baseline_expected_roi_pct": 219.09,
+        "roi_improvement_percentage_points": 7.56
+      }
+    },
+    {
+      "scenario": "High Resource Scenario",
+      "max_inventory": 10000,
+      "max_budget": 40000.0,
+      "ai_summary": {
+        "solver_status": "OPTIMAL",
+        "total_allocated_hcps": 200,
+        "total_samples_allocated": 10000,
+        "inventory_limit": 10000,
+        "inventory_utilization_pct": 100.0,
+        "total_cost": 35000.0,
+        "budget_limit": 40000.0,
+        "budget_utilization_pct": 87.5,
+        "predicted_incremental_rx": 2314.32,
+        "predicted_incremental_value": 104144.4,
+        "expected_profit": 69144.4,
+        "expected_roi": 1.9756
+      },
+      "baseline_summary": {
+        "total_allocated_hcps": 200,
+        "total_samples_allocated": 10000,
+        "total_cost": 35000.0,
+        "predicted_incremental_rx": 2251.79,
+        "expected_profit": 66330.55,
+        "expected_roi": 1.8952
+      },
+      "delta_comparison": {
+        "ai_expected_profit": 69144.4,
+        "baseline_expected_profit": 66330.55,
+        "profit_improvement": 2813.85,
+        "profit_improvement_pct": 4.24,
+        "ai_incremental_rx": 2314.32,
+        "baseline_incremental_rx": 2251.79,
+        "rx_improvement": 62.53,
+        "ai_expected_roi_pct": 197.56,
+        "baseline_expected_roi_pct": 189.52,
+        "roi_improvement_percentage_points": 8.04
+      }
+    }
+  ]
+}

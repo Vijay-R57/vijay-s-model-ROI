@@ -1,0 +1,32 @@
+{
+  "xgboost": {
+    "mae": 3.230148228396972,
+    "rmse": 5.8401664578985235,
+    "mape": 0.740095349082776,
+    "wape": 0.7917299487475131,
+    "bias": 0.08976419475343492,
+    "median_absolute_error": 1.6744283437728882,
+    "N": 36000
+  },
+  "baseline_last_period": {
+    "mae": 3.909222222222222,
+    "rmse": 7.610785475596822,
+    "mape": 1.1002722081771665,
+    "wape": 0.9581753191489362,
+    "bias": -0.016666666666666666,
+    "median_absolute_error": 2.0,
+    "N": 36000
+  },
+  "baseline_moving_avg": {
+    "mae": 3.334138888888889,
+    "rmse": 6.251221855874101,
+    "mape": 0.8703983968043912,
+    "wape": 0.8172187234042553,
+    "bias": 0.045861111111111096,
+    "median_absolute_error": 1.6666666666666667,
+    "N": 36000
+  },
+  "leakage_status": "LEAKAGE FREE",
+  "improvement_vs_last_period_mae_pct": 17.37,
+  "improvement_vs_moving_avg_mae_pct": 3.12
+}

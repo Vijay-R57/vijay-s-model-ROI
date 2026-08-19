@@ -1,0 +1,61 @@
+{
+  "validation_1_demand": {
+    "exercised_module": "src.models.demand_forecaster",
+    "dataset": "06_historical_sales.csv",
+    "target": "units_sold"
+  },
+  "validation_2_rx_response": {
+    "exercised_module": "src.models.rx_response_model",
+    "dataset": "07_sample_distribution_history.csv + 05_historical_rx.csv",
+    "target": "future_rx"
+  },
+  "validation_3_response_curves": {
+    "exercised_module": "src.models.rx_response_model",
+    "candidate_grid": [
+      0,
+      10,
+      25,
+      50,
+      100,
+      150,
+      200
+    ]
+  },
+  "validation_4_incremental_rx": {
+    "exercised_module": "src.models.rx_response_model",
+    "formula": "predicted_rx(q) - baseline_rx"
+  },
+  "validation_5_hcp_potential": {
+    "exercised_module": "src.features.hcp_features",
+    "grain": "HCP x Medicine"
+  },
+  "validation_6_similarity": {
+    "exercised_module": "src.models.similarity_engine",
+    "model": "all-MiniLM-L6-v2",
+    "metric": "cosine_similarity"
+  },
+  "validation_7_cold_start": {
+    "exercised_module": "src.features.comparable_performance",
+    "strategy": "similarity-weighted initial demand"
+  },
+  "validation_8_optimization": {
+    "exercised_module": "src.optimization.allocation_optimizer",
+    "solver": "OR-Tools SCIP/CBC"
+  },
+  "validation_9_baseline_comparison": {
+    "exercised_module": "src.optimization.allocation_optimizer",
+    "baseline": "fixed allocation to top potential HCPs"
+  },
+  "validation_10_what_if": {
+    "exercised_module": "src.scenarios.what_if_engine",
+    "type": "non-mutating simulation"
+  },
+  "validation_11_traceability": {
+    "exercised_module": "src.services.new_medicine_service",
+    "artifact": "end_to_end_trace.json"
+  },
+  "validation_12_feedback": {
+    "exercised_module": "src.feedback.outcome_processor",
+    "threshold": "MAPE > 0.25 AND N >= 50"
+  }
+}

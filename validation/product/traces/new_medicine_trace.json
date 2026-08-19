@@ -1,0 +1,83 @@
+{
+  "trace_id": "TRACE-NEW-MED-001",
+  "timestamp": "2026-08-17T02:50:04Z",
+  "latency_seconds": 20.997,
+  "request": {
+    "medicine_info": {
+      "medicine_name": "Antigravity CardiaCare 20mg",
+      "therapeutic_area": "Cardiology",
+      "indication": "Management of hypertension & angina",
+      "drug_class": "Antihypertensive",
+      "active_ingredient": "Amlodipine Besylate",
+      "target_specialty": "Cardiology, General Medicine"
+    },
+    "max_inventory": 5000,
+    "max_budget": 15000
+  },
+  "response_summary": {
+    "solver_status": "OPTIMAL",
+    "total_allocated_hcps": 87,
+    "total_samples_allocated": 4285,
+    "inventory_limit": 5000,
+    "inventory_utilization_pct": 85.7,
+    "total_cost": 14997.5,
+    "budget_limit": 15000.0,
+    "budget_utilization_pct": 99.98,
+    "predicted_incremental_rx": 871.16,
+    "predicted_incremental_value": 39202.2,
+    "expected_profit": 24204.7,
+    "expected_roi": 1.6139
+  },
+  "sample_allocations": [
+    {
+      "hcp_id": "HCP00004",
+      "hcp_name": "Dr. Synthetic 00004",
+      "specialty": "Dermatology",
+      "location_id": "ZN014",
+      "candidate_quantity": 50,
+      "incremental_rx": 10.11,
+      "expected_profit": 279.95,
+      "expected_roi": 1.5997
+    },
+    {
+      "hcp_id": "HCP00015",
+      "hcp_name": "Dr. Synthetic 00015",
+      "specialty": "Gynecology",
+      "location_id": "ZN011",
+      "candidate_quantity": 50,
+      "incremental_rx": 10.15,
+      "expected_profit": 281.75,
+      "expected_roi": 1.61
+    },
+    {
+      "hcp_id": "HCP00041",
+      "hcp_name": "Dr. Synthetic 00041",
+      "specialty": "Dermatology",
+      "location_id": "ZN012",
+      "candidate_quantity": 50,
+      "incremental_rx": 10.15,
+      "expected_profit": 281.75,
+      "expected_roi": 1.61
+    },
+    {
+      "hcp_id": "HCP00073",
+      "hcp_name": "Dr. Synthetic 00073",
+      "specialty": "Urology",
+      "location_id": "ZN010",
+      "candidate_quantity": 50,
+      "incremental_rx": 10.14,
+      "expected_profit": 281.3,
+      "expected_roi": 1.6074
+    },
+    {
+      "hcp_id": "HCP00146",
+      "hcp_name": "Dr. Synthetic 00146",
+      "specialty": "Urology",
+      "location_id": "ZN018",
+      "candidate_quantity": 50,
+      "incremental_rx": 10.24,
+      "expected_profit": 285.8,
+      "expected_roi": 1.6331
+    }
+  ]
+}

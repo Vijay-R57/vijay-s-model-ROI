@@ -1,0 +1,2 @@
+locations,hospitals,hcps,medicines,rx_transactions,sales_transactions,sample_transactions,total_transaction_rows,rx_months,sales_months,sample_months,general_medicines,special_medicines,hcp_medicine_pairs_with_rx,zones_with_hcps,hospitals_with_hcps
+30,180,5000,300,235000,204774,58000,497774,24,24,24,63,237,104773,30,180

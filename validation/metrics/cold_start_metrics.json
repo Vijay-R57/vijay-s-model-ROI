@@ -1,0 +1,14 @@
+{
+  "month_0_similarity_demand_units": 80.7,
+  "month_0_top_comparable_medicine": "Esome76 Care",
+  "month_0_top_similarity_score": 0.7167,
+  "lifecycle_transition_architecture": {
+    "month_0": "100% Similarity-Weighted Comparable Demand",
+    "month_1_3": "Blended Demand (Weighted Own History + Similarity)",
+    "month_3_plus": "Direct Own-History XGBoost Demand Forecasting"
+  },
+  "low_confidence_fallback_test": {
+    "fallback_triggered": true,
+    "status": "PASSED"
+  }
+}

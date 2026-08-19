@@ -1,0 +1,150 @@
+{
+  "scenario_params": {
+    "max_inventory": 12000,
+    "max_budget": 35000
+  },
+  "counts_before": {
+    "medicines": 106218,
+    "hcps": 5000,
+    "sales_transactions": 0,
+    "allocations": 0,
+    "outcomes": 0
+  },
+  "counts_after": {
+    "medicines": 106218,
+    "hcps": 5000,
+    "sales_transactions": 0,
+    "allocations": 0,
+    "outcomes": 0
+  },
+  "deltas": {
+    "medicines": 0,
+    "hcps": 0,
+    "sales_transactions": 0,
+    "allocations": 0,
+    "outcomes": 0
+  },
+  "non_mutating_verified": true,
+  "what_if_result": {
+    "scenario_params": {
+      "max_inventory": 12000,
+      "max_budget": 35000
+    },
+    "scenario_summary": {
+      "solver_status": "OPTIMAL",
+      "total_allocated_hcps": 200,
+      "total_samples_allocated": 10000,
+      "inventory_limit": 12000,
+      "inventory_utilization_pct": 83.33,
+      "total_cost": 35000.0,
+      "budget_limit": 35000,
+      "budget_utilization_pct": 100.0,
+      "predicted_incremental_rx": 1999.07,
+      "predicted_incremental_value": 89958.15,
+      "expected_profit": 54958.15,
+      "expected_roi": 1.5702
+    },
+    "baseline_summary": {
+      "total_allocated_hcps": 240,
+      "total_samples_allocated": 12000,
+      "total_cost": 42000.0,
+      "predicted_incremental_rx": 1940.71,
+      "expected_profit": 45331.95,
+      "expected_roi": 1.0793
+    },
+    "delta_analysis": {
+      "ai_expected_profit": 54958.15,
+      "baseline_expected_profit": 45331.95,
+      "profit_improvement": 9626.2,
+      "profit_improvement_pct": 21.23,
+      "ai_incremental_rx": 1999.07,
+      "baseline_incremental_rx": 1940.71,
+      "rx_improvement": 58.36,
+      "ai_expected_roi_pct": 157.02,
+      "baseline_expected_roi_pct": 107.93,
+      "roi_improvement_percentage_points": 49.09
+    },
+    "top_allocated_hcps": [
+      {
+        "hcp_id": "HCP00004",
+        "hcp_name": "Dr. Synthetic 00004",
+        "candidate_quantity": 50,
+        "incremental_rx": 10.11,
+        "expected_profit": 279.95,
+        "expected_roi": 1.5997
+      },
+      {
+        "hcp_id": "HCP00015",
+        "hcp_name": "Dr. Synthetic 00015",
+        "candidate_quantity": 50,
+        "incremental_rx": 10.15,
+        "expected_profit": 281.75,
+        "expected_roi": 1.61
+      },
+      {
+        "hcp_id": "HCP00029",
+        "hcp_name": "Dr. Synthetic 00029",
+        "candidate_quantity": 50,
+        "incremental_rx": 9.76,
+        "expected_profit": 264.2,
+        "expected_roi": 1.5097
+      },
+      {
+        "hcp_id": "HCP00041",
+        "hcp_name": "Dr. Synthetic 00041",
+        "candidate_quantity": 50,
+        "incremental_rx": 10.15,
+        "expected_profit": 281.75,
+        "expected_roi": 1.61
+      },
+      {
+        "hcp_id": "HCP00059",
+        "hcp_name": "Dr. Synthetic 00059",
+        "candidate_quantity": 50,
+        "incremental_rx": 10.0,
+        "expected_profit": 275.0,
+        "expected_roi": 1.5714
+      },
+      {
+        "hcp_id": "HCP00068",
+        "hcp_name": "Dr. Synthetic 00068",
+        "candidate_quantity": 50,
+        "incremental_rx": 9.76,
+        "expected_profit": 264.2,
+        "expected_roi": 1.5097
+      },
+      {
+        "hcp_id": "HCP00073",
+        "hcp_name": "Dr. Synthetic 00073",
+        "candidate_quantity": 50,
+        "incremental_rx": 10.14,
+        "expected_profit": 281.3,
+        "expected_roi": 1.6074
+      },
+      {
+        "hcp_id": "HCP00075",
+        "hcp_name": "Dr. Synthetic 00075",
+        "candidate_quantity": 50,
+        "incremental_rx": 9.92,
+        "expected_profit": 271.4,
+        "expected_roi": 1.5509
+      },
+      {
+        "hcp_id": "HCP00141",
+        "hcp_name": "Dr. Synthetic 00141",
+        "candidate_quantity": 50,
+        "incremental_rx": 10.02,
+        "expected_profit": 275.9,
+        "expected_roi": 1.5766
+      },
+      {
+        "hcp_id": "HCP00146",
+        "hcp_name": "Dr. Synthetic 00146",
+        "candidate_quantity": 50,
+        "incremental_rx": 10.24,
+        "expected_profit": 285.8,
+        "expected_roi": 1.6331
+      }
+    ]
+  }
+}

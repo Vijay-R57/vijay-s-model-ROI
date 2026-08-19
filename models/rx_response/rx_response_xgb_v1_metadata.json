@@ -1,0 +1,22 @@
+{
+  "model_version": "rx_response_xgb_v1",
+  "feature_cols": [
+    "samples_given",
+    "current_rx",
+    "patient_volume",
+    "experience_years"
+  ],
+  "target_col": "target_future_rx",
+  "metrics": {
+    "mae": 1.5773185237201852,
+    "rmse": 2.2000950835857265,
+    "mape": 0.779196701129795,
+    "wape": 0.5428537863361855
+  },
+  "hyperparameters": {
+    "n_estimators": 100,
+    "learning_rate": 0.05,
+    "max_depth": 5,
+    "random_state": 42
+  }
+}

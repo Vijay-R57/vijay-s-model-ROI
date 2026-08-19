@@ -1,0 +1,20 @@
+{
+  "model_name": "all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "configured_threshold": 0.4,
+  "total_similarity_pairs_evaluated": 25,
+  "threshold_pass_count": 25,
+  "threshold_fail_count": 0,
+  "threshold_pass_percentage": 100.0,
+  "score_distribution": {
+    "min": 0.6893,
+    "max": 0.9609,
+    "mean": 0.7962,
+    "median": 0.7932,
+    "percentiles": {
+      "p25": 0.7509,
+      "p75": 0.837,
+      "p90": 0.864
+    }
+  }
+}

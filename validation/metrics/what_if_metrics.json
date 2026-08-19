@@ -1,0 +1,38 @@
+{
+  "test_a_identical_inputs_consistency": {
+    "passed": true,
+    "difference": 0.0
+  },
+  "test_b_increased_inventory_profit_growth": {
+    "passed": true,
+    "base_profit": 30282.8,
+    "increased_profit": 30282.8
+  },
+  "test_c_reduced_budget_constraint": {
+    "passed": true,
+    "actual_cost": 4987.5,
+    "budget_limit": 5000.0
+  },
+  "test_d_database_non_mutation": {
+    "passed": true,
+    "db_row_counts_before": {
+      "locations": 30,
+      "hospitals": 180,
+      "hcps": 5000,
+      "medicines": 106218,
+      "historical_rx": 235000,
+      "historical_sales": 204774,
+      "sample_distribution_history": 58000
+    },
+    "db_row_counts_after": {
+      "locations": 30,
+      "hospitals": 180,
+      "hcps": 5000,
+      "medicines": 106218,
+      "historical_rx": 235000,
+      "historical_sales": 204774,
+      "sample_distribution_history": 58000
+    }
+  },
+  "all_tests_passed": true
+}

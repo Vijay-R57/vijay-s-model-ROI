@@ -1,0 +1,26 @@
+{
+  "project_root": "c:/ALONE",
+  "frontend_path": "c:/ALONE/frontend",
+  "backend_path": "c:/ALONE/src/api/main.py",
+  "api_base_url": "http://localhost:8000",
+  "frontend_base_url": "http://localhost:5173",
+  "database_path": "c:/ALONE/data/interim/antigravity_pharmaceutical.db",
+  "database_type": "SQLite3",
+  "model_versions": {
+    "similarity_engine": "similarity_v1 (SentenceTransformer all-MiniLM-L6-v2)",
+    "demand_forecast": "demand_xgb_v1 (XGBoost 3.4.1)",
+    "rx_response": "rx_response_xgb_v1 (XGBoost 3.4.1 monotone)",
+    "hcp_potential": "hcp_potential_v1",
+    "optimizer": "ortools_mip_v1 (OR-Tools 9.15.6755 CBC MIP)"
+  },
+  "governance_status": "v1.0.0-validated / Production Candidate",
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.13.5",
+    "node_version": "v22.19.0",
+    "npm_version": "10.9.3",
+    "vite_version": "v8.2.1",
+    "react_version": "19.0.0"
+  },
+  "timestamp": "2026-08-17T02:45:10+05:30"
+}

@@ -1,0 +1,21 @@
+{
+  "case_a_insufficient_outcomes": {
+    "outcomes_count": 49,
+    "expected_retrain": false,
+    "actual_retrain": false,
+    "passed": true
+  },
+  "case_b_acceptable_error": {
+    "outcomes_count": 50,
+    "expected_retrain": false,
+    "actual_retrain": false,
+    "passed": true
+  },
+  "case_c_threshold_triggered": {
+    "outcomes_count": 50,
+    "expected_retrain": true,
+    "actual_retrain": true,
+    "passed": true
+  },
+  "retraining_logic_verified": true
+}

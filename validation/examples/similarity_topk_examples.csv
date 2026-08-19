@@ -1,0 +1,26 @@
+query_medicine_id,query_medicine_name,query_therapeutic_area,similar_medicine_id,similar_medicine_name,similarity_score,rank,passes_threshold,therapeutic_area,indication,drug_class,target_specialty
+MED024,Rosu82 Plus,Dermatology,MED296,Rosu24 Care,0.9286200404167175,1,True,Dermatology,Management of dermatology related conditions,Antifungal,Dermatology
+MED024,Rosu82 Plus,Dermatology,MED283,Rosu55 Care,0.8549626469612122,2,True,ENT,Management of ent related conditions,Antihistamine,"ENT, General Medicine"
+MED024,Rosu82 Plus,Dermatology,MED007,Rosu64 Care,0.8370252847671509,3,True,General,Management of general related conditions,Vitamin Supplement,"Cardiology, Dermatology, Diabetology, ENT, Gastroenterology, General Medicine, Gynecology, Nephrology, Neurology, Oncology, Orthopedics, Pediatrics, Psychiatry, Pulmonology, Urology"
+MED024,Rosu82 Plus,Dermatology,MED153,Rosu64 Care,0.8320207595825195,4,True,Pediatrics,Management of pediatrics related conditions,Antipyretic,"General Medicine, Pediatrics"
+MED024,Rosu82 Plus,Dermatology,MED225,Dapa15 Care,0.7214479446411133,5,True,Dermatology,Management of dermatology related conditions,Retinoid,Dermatology
+MED065,Azi95 Care,Women's Health,MED238,Azi94 Care,0.8214050531387329,1,True,Nephrology,Management of nephrology related conditions,Phosphate Binder,"General Medicine, Nephrology"
+MED065,Azi95 Care,Women's Health,MED099,Azi79 Care,0.8107366561889648,2,True,Nephrology,Management of nephrology related conditions,Electrolyte,"General Medicine, Nephrology"
+MED065,Azi95 Care,Women's Health,MED113,Azi16 Care,0.7755674123764038,3,True,Diabetes,Management of diabetes related conditions,Biguanide,"Diabetology, General Medicine"
+MED065,Azi95 Care,Women's Health,MED167,Azi38 Care,0.7649093270301819,4,True,Orthopedics,Management of orthopedics related conditions,NSAID,"General Medicine, Orthopedics"
+MED065,Azi95 Care,Women's Health,MED122,Napro83 Care,0.7054634094238281,5,True,Women's Health,Management of women's health related conditions,Antifungal,"General Medicine, Gynecology"
+MED049,Gluco42 Plus,Nephrology,MED253,Gluco14 Care,0.960883617401123,1,True,Nephrology,Management of nephrology related conditions,Erythropoiesis Agent,"General Medicine, Nephrology"
+MED049,Gluco42 Plus,Nephrology,MED106,Gluco30 Care,0.7355287075042725,2,True,Cardiology,Management of cardiology related conditions,Antiplatelet,"Cardiology, General Medicine"
+MED049,Gluco42 Plus,Nephrology,MED238,Azi94 Care,0.7040274739265442,3,True,Nephrology,Management of nephrology related conditions,Phosphate Binder,"General Medicine, Nephrology"
+MED049,Gluco42 Plus,Nephrology,MED288,Gastro45 Plus,0.6920280456542969,4,True,Diabetes,Management of diabetes related conditions,Insulin Analog,"Diabetology, General Medicine"
+MED049,Gluco42 Plus,Nephrology,MED099,Azi79 Care,0.6893293261528015,5,True,Nephrology,Management of nephrology related conditions,Electrolyte,"General Medicine, Nephrology"
+MED010,Panto39 Care,Neurology,MED152,Lora84 Care,0.793205201625824,1,True,Neurology,Management of neurology related conditions,Migraine Agent,"Neurology, Psychiatry"
+MED010,Panto39 Care,Neurology,MED058,Panto73 Care,0.7766066789627075,2,True,Dermatology,Management of dermatology related conditions,Antifungal,Dermatology
+MED010,Panto39 Care,Neurology,MED176,Panto48 Care,0.7740868330001831,3,True,Pediatrics,Management of pediatrics related conditions,Cough/Cold,"General Medicine, Pediatrics"
+MED010,Panto39 Care,Neurology,MED090,Panto90 Care,0.7534000277519226,4,True,Women's Health,Management of women's health related conditions,Iron/Folate,"General Medicine, Gynecology"
+MED010,Panto39 Care,Neurology,MED143,Moxi37 Plus,0.7509393692016602,5,True,Neurology,Management of neurology related conditions,Migraine Agent,"Neurology, Psychiatry"
+MED265,Gastro48 Care,Respiratory,MED190,Napro50 Care,0.8699721097946167,1,True,Respiratory,Management of respiratory related conditions,Antihistamine,"General Medicine, Pulmonology"
+MED265,Gastro48 Care,Respiratory,MED170,Napro21 Plus,0.8468246459960938,2,True,Respiratory,Management of respiratory related conditions,Antihistamine,"General Medicine, Pulmonology"
+MED265,Gastro48 Care,Respiratory,MED204,Lora79 Care,0.8460524082183838,3,True,Respiratory,Management of respiratory related conditions,Antihistamine,"General Medicine, Pulmonology"
+MED265,Gastro48 Care,Respiratory,MED026,Levo89 Care,0.8329570293426514,4,True,Respiratory,Management of respiratory related conditions,Antihistamine,"General Medicine, Pulmonology"
+MED265,Gastro48 Care,Respiratory,MED262,Esome79 Plus,0.8263509273529053,5,True,Respiratory,Management of respiratory related conditions,Antihistamine,"General Medicine, Pulmonology"

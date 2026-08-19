@@ -1,0 +1,9 @@
+{
+  "ai_expected_profit": 24204.7,
+  "baseline_expected_profit": 19321.7,
+  "profit_gain": 4883.0,
+  "calculated_uplift_pct": 25.2721,
+  "reported_uplift_pct": 25.27,
+  "match": true,
+  "independent_recomputation_verified": true
+}

@@ -1,0 +1,40 @@
+{
+  "integrity": {
+    "observed_historical_training_rows": 5083,
+    "artificial_generated_label_rows": 0,
+    "temporal_leakage_rows": 0,
+    "training_integrity_status": "PASSED"
+  },
+  "overall_metrics": {
+    "mae": 1.5773185237201852,
+    "rmse": 2.2000950835857265,
+    "mape": 0.779196701129795,
+    "wape": 0.5428537863361855,
+    "bias": -0.027924991052528162,
+    "r2": 0.07657814025878906,
+    "N": 1017
+  },
+  "segmented_error_by_specialty": {
+    "Cardiology": 1.79,
+    "Dermatology": 1.54,
+    "Diabetology": 1.34,
+    "ENT": 1.23,
+    "Gastroenterology": 1.47,
+    "General Medicine": 1.55,
+    "Gynecology": 2.01,
+    "Nephrology": 1.35,
+    "Neurology": 1.78,
+    "Oncology": 1.77,
+    "Orthopedics": 1.34,
+    "Pediatrics": 1.49,
+    "Psychiatry": 1.58,
+    "Pulmonology": 1.85,
+    "Urology": 1.54
+  },
+  "segmented_error_by_sample_bucket": {
+    "0": NaN,
+    "1-10": 1.23,
+    "11-50": 1.94,
+    "51-200": NaN
+  }
+}

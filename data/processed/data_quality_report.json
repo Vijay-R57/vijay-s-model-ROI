@@ -1,0 +1,85 @@
+{
+  "summary": {
+    "total_checks": 15,
+    "passed_checks": 12,
+    "failed_checks": 3,
+    "status": "WARNING"
+  },
+  "checks": [
+    {
+      "check_name": "PK Uniqueness: Location",
+      "passed": true,
+      "details": "Unique locations: 30/30"
+    },
+    {
+      "check_name": "PK Uniqueness: Hospital",
+      "passed": true,
+      "details": "Unique hospitals: 180/180"
+    },
+    {
+      "check_name": "PK Uniqueness: HCP",
+      "passed": true,
+      "details": "Unique HCPs: 5000/5000"
+    },
+    {
+      "check_name": "PK Uniqueness: Medicine",
+      "passed": false,
+      "details": "Unique medicines: 79/106218"
+    },
+    {
+      "check_name": "PK Uniqueness: Rx",
+      "passed": true,
+      "details": "Unique Rx IDs: 235000/235000"
+    },
+    {
+      "check_name": "FK Integrity: HCP -> Hospital",
+      "passed": true,
+      "details": "Invalid Hospital IDs in HCP master: 0"
+    },
+    {
+      "check_name": "FK Integrity: Historical Rx -> HCP",
+      "passed": true,
+      "details": "Invalid HCP IDs in Rx: 0"
+    },
+    {
+      "check_name": "FK Integrity: Historical Rx -> Medicine",
+      "passed": false,
+      "details": "Invalid Medicine IDs in Rx: 221"
+    },
+    {
+      "check_name": "FK Integrity: Historical Sales -> Medicine",
+      "passed": false,
+      "details": "Invalid Medicine IDs in Sales: 221"
+    },
+    {
+      "check_name": "FK Integrity: Sample Distribution -> HCP",
+      "passed": true,
+      "details": "Invalid HCP IDs in Samples: 0"
+    },
+    {
+      "check_name": "Numeric Validity: Non-Negative Rx Quantity",
+      "passed": true,
+      "details": "Negative Rx count: 0"
+    },
+    {
+      "check_name": "Numeric Validity: Non-Negative Sales Units",
+      "passed": true,
+      "details": "Negative sales units: 0"
+    },
+    {
+      "check_name": "Numeric Validity: Non-Negative Sample Distributed",
+      "passed": true,
+      "details": "Negative samples: 0"
+    },
+    {
+      "check_name": "Temporal Validity: Rx Dates Non-Null",
+      "passed": true,
+      "details": "Null Rx dates: 0"
+    },
+    {
+      "check_name": "Temporal Validity: Sales Dates Non-Null",
+      "passed": true,
+      "details": "Null Sales dates: 0"
+    }
+  ]
+}

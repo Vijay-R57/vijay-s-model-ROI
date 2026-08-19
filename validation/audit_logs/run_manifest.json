@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-08-17T12:50:08.120852",
+  "project_path": "c:\\ALONE",
+  "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "package_versions": {
+    "pandas": "3.0.5",
+    "numpy": "2.4.4",
+    "xgboost": "3.4.1",
+    "ortools": "9.15.6755",
+    "sentence_transformers": "5.4.1",
+    "sklearn": "1.8.0",
+    "fastapi": "0.115.5",
+    "sqlalchemy": "2.0.52",
+    "pydantic": "2.10.3"
+  },
+  "random_seed": 42,
+  "dataset_version": "v1_synthetic_zip",
+  "config_version": "default_config.yaml"
+}

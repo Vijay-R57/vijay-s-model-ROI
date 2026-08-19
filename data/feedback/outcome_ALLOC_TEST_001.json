@@ -1,0 +1,15 @@
+{
+  "allocation_id": "ALLOC_TEST_001",
+  "medicine_id": "MED001",
+  "hcp_id": "HCP00001",
+  "actual_quantity": 50,
+  "predicted_rx": 22.0,
+  "actual_rx": 24.0,
+  "abs_error_rx": 2.0,
+  "pct_error_rx": 0.0833,
+  "predicted_roi": 1.25,
+  "actual_cost": 175.0,
+  "actual_revenue": 1080.0,
+  "actual_profit": 905.0,
+  "actual_roi": 5.1714
+}

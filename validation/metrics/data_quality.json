@@ -1,0 +1,64 @@
+{
+  "raw_counts": {
+    "locations": 30,
+    "hospitals": 180,
+    "hcps": 5000,
+    "medicines": 106218,
+    "rx": 235000,
+    "sales": 204774,
+    "samples": 58000
+  },
+  "null_counts": {
+    "locations": 0,
+    "hospitals": 0,
+    "hcps": 0,
+    "medicines": 0,
+    "rx": 0,
+    "sales": 0,
+    "samples": 0
+  },
+  "duplicate_counts": {
+    "locations": 0,
+    "hospitals": 0,
+    "hcps": 0,
+    "medicines": 106139,
+    "rx": 0,
+    "sales": 0,
+    "samples": 0
+  },
+  "pk_checks": {
+    "locations": true,
+    "hospitals": true,
+    "hcps": true,
+    "medicines": false,
+    "rx": true
+  },
+  "fk_checks": {
+    "hcp_to_hospital_invalid_count": 0,
+    "rx_to_medicine_invalid_count": 221,
+    "rx_to_hcp_invalid_count": 0
+  },
+  "negative_value_checks": {
+    "negative_rx_count": 0,
+    "negative_sales_units": 0,
+    "negative_samples_distributed": 0
+  },
+  "value_distributions": {
+    "medicine_categories": {
+      "SPECIALIZED": 105646,
+      "GENERAL": 572
+    },
+    "top_hcp_specialties": {
+      "General Medicine": 845,
+      "Pediatrics": 434,
+      "Diabetology": 421,
+      "Gynecology": 373,
+      "Orthopedics": 364,
+      "Cardiology": 363,
+      "Dermatology": 337,
+      "ENT": 306,
+      "Pulmonology": 295,
+      "Urology": 269
+    }
+  }
+}

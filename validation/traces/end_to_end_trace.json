@@ -1,0 +1,32 @@
+{
+  "trace_id": "TRACE_F64E59D9",
+  "allocation_id": "ALLOC_56BF1A7E",
+  "timestamp": "2026-08-17T12:50:53.764796",
+  "medicine_id": "MED_TRACE_001",
+  "medicine_name": "Antigravity CardiaCare 20mg",
+  "location_id": "ZN010",
+  "hcp_id": "HCP00059",
+  "hcp_name": "Dr. Synthetic 00059",
+  "specialty": "General Medicine",
+  "model_versions": {
+    "similarity_model": "SentenceTransformer_all-MiniLM-L6-v2",
+    "demand_model": "demand_xgb_v1",
+    "rx_response_model": "rx_response_xgb_v1"
+  },
+  "similarity_result": {
+    "top_1_comparable_medicine": "Esome76 Care",
+    "similarity_score": 0.7167185544967651
+  },
+  "initial_demand_estimate": 80.7,
+  "candidate_quantity_selected": 50,
+  "predicted_incremental_rx": 13.87,
+  "expected_profit": 449.15,
+  "expected_roi": 2.5666,
+  "solver_status": "OPTIMAL",
+  "reference_integrity": {
+    "medicine_id_valid": true,
+    "hcp_id_valid": true,
+    "location_id_valid": true,
+    "broken_links_count": 0
+  }
+}

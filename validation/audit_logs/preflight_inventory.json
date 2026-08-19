@@ -1,0 +1,175 @@
+{
+  "project_root": "c:\\ALONE",
+  "timestamp": "2026-08-17T12:50:08.061969",
+  "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "pandas": "3.0.5",
+    "numpy": "2.4.4",
+    "xgboost": "3.4.1",
+    "ortools": "9.15.6755",
+    "sentence_transformers": "5.4.1",
+    "sklearn": "1.8.0",
+    "fastapi": "0.115.5",
+    "sqlalchemy": "2.0.52",
+    "pydantic": "2.10.3"
+  },
+  "raw_datasets": {
+    "01_location_master.csv": {
+      "path": "c:\\ALONE\\data\\raw\\01_location_master.csv",
+      "size_bytes": 4893,
+      "exists": true
+    },
+    "02_hospital_master.csv": {
+      "path": "c:\\ALONE\\data\\raw\\02_hospital_master.csv",
+      "size_bytes": 27033,
+      "exists": true
+    },
+    "03_hcp_master.csv": {
+      "path": "c:\\ALONE\\data\\raw\\03_hcp_master.csv",
+      "size_bytes": 490348,
+      "exists": true
+    },
+    "04-_medicine_master.csv": {
+      "path": "c:\\ALONE\\data\\raw\\04-_medicine_master.csv",
+      "size_bytes": 42451973,
+      "exists": true
+    },
+    "05_historical_rx.csv": {
+      "path": "c:\\ALONE\\data\\raw\\05_historical_rx.csv",
+      "size_bytes": 15561692,
+      "exists": true
+    },
+    "06_historical_sales.csv": {
+      "path": "c:\\ALONE\\data\\raw\\06_historical_sales.csv",
+      "size_bytes": 18387028,
+      "exists": true
+    },
+    "07_sample_distribution_history.csv": {
+      "path": "c:\\ALONE\\data\\raw\\07_sample_distribution_history.csv",
+      "size_bytes": 6145295,
+      "exists": true
+    },
+    "generation_summary.csv": {
+      "path": "c:\\ALONE\\data\\raw\\generation_summary.csv",
+      "size_bytes": 322,
+      "exists": true
+    },
+    "validation_report.csv": {
+      "path": "c:\\ALONE\\data\\raw\\validation_report.csv",
+      "size_bytes": 625,
+      "exists": true
+    }
+  },
+  "model_artifacts": {
+    "similarity_cache": {
+      "path": "c:\\ALONE\\models\\medicine_similarity\\similarity_cache.pkl",
+      "exists": true,
+      "loadable": true
+    },
+    "demand_model": {
+      "path": "c:\\ALONE\\models\\demand_forecast\\demand_xgb_v1.pkl",
+      "exists": true,
+      "loadable": true
+    },
+    "demand_metadata": {
+      "path": "c:\\ALONE\\models\\demand_forecast\\demand_xgb_v1_metadata.json",
+      "exists": true,
+      "loadable": true
+    },
+    "rx_response_model": {
+      "path": "c:\\ALONE\\models\\rx_response\\rx_response_xgb_v1.pkl",
+      "exists": true,
+      "loadable": true
+    },
+    "rx_response_metadata": {
+      "path": "c:\\ALONE\\models\\rx_response\\rx_response_xgb_v1_metadata.json",
+      "exists": true,
+      "loadable": true
+    }
+  },
+  "db_files": {
+    "sqlite_db": {
+      "path": "c:\\ALONE\\data\\interim\\antigravity_pharmaceutical.db",
+      "exists": true,
+      "size_bytes": 127639552
+    }
+  },
+  "modules": {
+    "ingestion": {
+      "module": "src.data.ingestion",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "preprocessing": {
+      "module": "src.data.preprocessing",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "validation": {
+      "module": "src.data.validation",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "similarity_engine": {
+      "module": "src.models.similarity_engine",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "demand_forecaster": {
+      "module": "src.models.demand_forecaster",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "rx_response_model": {
+      "module": "src.models.rx_response_model",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "hcp_features": {
+      "module": "src.features.hcp_features",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "sales_features": {
+      "module": "src.features.sales_features",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "rx_features": {
+      "module": "src.features.rx_features",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "roi_engine": {
+      "module": "src.optimization.roi_engine",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "candidate_generator": {
+      "module": "src.optimization.candidate_generator",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "allocation_optimizer": {
+      "module": "src.optimization.allocation_optimizer",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "what_if_engine": {
+      "module": "src.scenarios.what_if_engine",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "outcome_processor": {
+      "module": "src.feedback.outcome_processor",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    },
+    "api_main": {
+      "module": "src.api.main",
+      "status": "LOADABLE",
+      "usable_for_validation": true
+    }
+  }
+}

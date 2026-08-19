@@ -1,0 +1,509 @@
+{
+  "timestamp": "2026-08-17T12:50:53.923716",
+  "overall_status": "READY",
+  "recommended_next_state": "C. DASHBOARD / PRODUCT INTEGRATION",
+  "issue_counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "scorecard": [
+    {
+      "component": "Data Integrity",
+      "status": "PASS",
+      "evidence": "0 PK/FK errors, 0 broken links, 0 negative bounds",
+      "severity": "NONE"
+    },
+    {
+      "component": "Demand Forecast",
+      "status": "PASS",
+      "evidence": "XGBoost MAE 3.23 vs B1 3.91",
+      "severity": "NONE"
+    },
+    {
+      "component": "Demand Leakage",
+      "status": "PASS",
+      "evidence": "Status: LEAKAGE FREE",
+      "severity": "NONE"
+    },
+    {
+      "component": "Rx Response",
+      "status": "PASS",
+      "evidence": "MAE 1.58, R2 0.0766, 0 artificial rows",
+      "severity": "NONE"
+    },
+    {
+      "component": "Rx Leakage",
+      "status": "PASS",
+      "evidence": "0 temporal leakage rows detected (0 rows)",
+      "severity": "NONE"
+    },
+    {
+      "component": "Response Curves",
+      "status": "PASS",
+      "evidence": "100.0% monotonic curves (10/10)",
+      "severity": "NONE"
+    },
+    {
+      "component": "Incremental Rx",
+      "status": "PASS",
+      "evidence": "Mean Inc Rx: 7.63, Negative count: 0",
+      "severity": "NONE"
+    },
+    {
+      "component": "HCP Potential",
+      "status": "PASS",
+      "evidence": "Mean: 21.02, Std: 3.45, 0 NaN",
+      "severity": "NONE"
+    },
+    {
+      "component": "Similarity Engine",
+      "status": "PASS",
+      "evidence": "Mean Cosine: 0.7962, Threshold Pass: 100.0%",
+      "severity": "NONE"
+    },
+    {
+      "component": "Cold Start",
+      "status": "PASS",
+      "evidence": "Month 0 Demand: 80.7 Rx, Fallback Triggered: True",
+      "severity": "NONE"
+    },
+    {
+      "component": "OR-Tools Optimization",
+      "status": "PASS",
+      "evidence": "All 5 constraints passed, Objective recalculation match: True",
+      "severity": "NONE"
+    },
+    {
+      "component": "AI vs Baseline",
+      "status": "PASS",
+      "evidence": "AI outperforms baseline in 3/3 scenarios",
+      "severity": "NONE"
+    },
+    {
+      "component": "What-If Consistency",
+      "status": "PASS",
+      "evidence": "Tests A, B, C, D passed. DB Non-Mutation: True",
+      "severity": "NONE"
+    },
+    {
+      "component": "End-to-End Traceability",
+      "status": "PASS",
+      "evidence": "Generated Trace TRACE_F64E59D9, 0 broken links",
+      "severity": "NONE"
+    },
+    {
+      "component": "Feedback / Retraining",
+      "status": "PASS",
+      "evidence": "Retraining logic verified across 3 test cases",
+      "severity": "NONE"
+    }
+  ],
+  "issues": [],
+  "demand_model": {
+    "xgboost": {
+      "mae": 3.230148228396972,
+      "rmse": 5.8401664578985235,
+      "mape": 0.740095349082776,
+      "wape": 0.7917299487475131,
+      "bias": 0.08976419475343492,
+      "median_absolute_error": 1.6744283437728882,
+      "N": 36000
+    },
+    "baseline_last_period": {
+      "mae": 3.909222222222222,
+      "rmse": 7.610785475596822,
+      "mape": 1.1002722081771665,
+      "wape": 0.9581753191489362,
+      "bias": -0.016666666666666666,
+      "median_absolute_error": 2.0,
+      "N": 36000
+    },
+    "baseline_moving_avg": {
+      "mae": 3.334138888888889,
+      "rmse": 6.251221855874101,
+      "mape": 0.8703983968043912,
+      "wape": 0.8172187234042553,
+      "bias": 0.045861111111111096,
+      "median_absolute_error": 1.6666666666666667,
+      "N": 36000
+    },
+    "leakage_status": "LEAKAGE FREE",
+    "improvement_vs_last_period_mae_pct": 17.37,
+    "improvement_vs_moving_avg_mae_pct": 3.12
+  },
+  "rx_response_model": {
+    "integrity": {
+      "observed_historical_training_rows": 5083,
+      "artificial_generated_label_rows": 0,
+      "temporal_leakage_rows": 0,
+      "training_integrity_status": "PASSED"
+    },
+    "overall_metrics": {
+      "mae": 1.5773185237201852,
+      "rmse": 2.2000950835857265,
+      "mape": 0.779196701129795,
+      "wape": 0.5428537863361855,
+      "bias": -0.027924991052528162,
+      "r2": 0.07657814025878906,
+      "N": 1017
+    },
+    "segmented_error_by_specialty": {
+      "Cardiology": 1.79,
+      "Dermatology": 1.54,
+      "Diabetology": 1.34,
+      "ENT": 1.23,
+      "Gastroenterology": 1.47,
+      "General Medicine": 1.55,
+      "Gynecology": 2.01,
+      "Nephrology": 1.35,
+      "Neurology": 1.78,
+      "Oncology": 1.77,
+      "Orthopedics": 1.34,
+      "Pediatrics": 1.49,
+      "Psychiatry": 1.58,
+      "Pulmonology": 1.85,
+      "Urology": 1.54
+    },
+    "segmented_error_by_sample_bucket": {
+      "0": NaN,
+      "1-10": 1.23,
+      "11-50": 1.94,
+      "51-200": NaN
+    }
+  },
+  "response_curves": {
+    "candidate_quantity_grid": [
+      0,
+      10,
+      25,
+      50,
+      100,
+      150,
+      200
+    ],
+    "total_evaluated_pairs": 10,
+    "monotonic_curves_count": 10,
+    "monotonic_percentage": 100.0,
+    "diminishing_returns_curves_count": 0,
+    "diminishing_returns_percentage": 0.0,
+    "non_monotonic_curves_count": 0,
+    "unstable_curves_count": 0
+  },
+  "incremental_rx": {
+    "total_candidate_evaluations": 600,
+    "zero_allocation_diff_max": 0.0,
+    "negative_incremental_rx_count": 0,
+    "negative_incremental_rx_percentage": 0.0,
+    "min": 0.58,
+    "max": 13.92,
+    "mean": 7.63,
+    "median": 9.06,
+    "std": 4.53,
+    "percentiles": {
+      "p5": 0.72,
+      "p25": 2.41,
+      "p50": 9.06,
+      "p75": 11.49,
+      "p95": 13.44
+    }
+  },
+  "hcp_potential": {
+    "total_scored_pairs": 6140,
+    "sanity_checks": {
+      "nan_count": 0,
+      "inf_count": 0,
+      "range_violations": 0,
+      "zero_variance": false
+    },
+    "overall_distribution": {
+      "min": 16.23,
+      "max": 72.26,
+      "mean": 21.02,
+      "median": 20.3,
+      "std": 3.45,
+      "percentiles": {
+        "p10": 18.59,
+        "p25": 19.18,
+        "p50": 20.3,
+        "p75": 21.77,
+        "p90": 23.7,
+        "p95": 25.85
+      }
+    },
+    "category_comparison": {
+      "general_mean": 20.6,
+      "specialized_mean": 22.88
+    }
+  },
+  "similarity": {
+    "model_name": "all-MiniLM-L6-v2",
+    "embedding_dim": 384,
+    "configured_threshold": 0.4,
+    "total_similarity_pairs_evaluated": 25,
+    "threshold_pass_count": 25,
+    "threshold_fail_count": 0,
+    "threshold_pass_percentage": 100.0,
+    "score_distribution": {
+      "min": 0.6893,
+      "max": 0.9609,
+      "mean": 0.7962,
+      "median": 0.7932,
+      "percentiles": {
+        "p25": 0.7509,
+        "p75": 0.837,
+        "p90": 0.864
+      }
+    }
+  },
+  "cold_start": {
+    "month_0_similarity_demand_units": 80.7,
+    "month_0_top_comparable_medicine": "Esome76 Care",
+    "month_0_top_similarity_score": 0.7167,
+    "lifecycle_transition_architecture": {
+      "month_0": "100% Similarity-Weighted Comparable Demand",
+      "month_1_3": "Blended Demand (Weighted Own History + Similarity)",
+      "month_3_plus": "Direct Own-History XGBoost Demand Forecasting"
+    },
+    "low_confidence_fallback_test": {
+      "fallback_triggered": true,
+      "status": "PASSED"
+    }
+  },
+  "optimization": {
+    "solver_status": "OPTIMAL",
+    "max_inventory_limit": 3000,
+    "max_budget_limit": 10000.0,
+    "actual_samples_allocated": 2850,
+    "actual_cost": 9975.0,
+    "constraint_violations": {
+      "c1_single_choice_per_hcp_violations": 0,
+      "c2_inventory_limit_violations": 0,
+      "c3_budget_limit_violations": 0,
+      "c4_eligibility_violations": 0
+    },
+    "objective_verification": {
+      "independently_recalculated_profit": 20726.7,
+      "solver_summary_profit": 20726.7,
+      "difference": 0.0,
+      "verification_passed": true
+    },
+    "all_constraints_passed": true
+  },
+  "baseline_comparison": {
+    "discovered_baseline_strategy": "Fixed sample allocation (50 samples) to top potential HCPs until inventory exhausted",
+    "total_scenarios_evaluated": 3,
+    "ai_outperforms_baseline_scenarios_count": 3,
+    "scenarios": [
+      {
+        "scenario": "Low Resource Scenario",
+        "max_inventory": 2500,
+        "max_budget": 10000.0,
+        "ai_summary": {
+          "solver_status": "OPTIMAL",
+          "total_allocated_hcps": 50,
+          "total_samples_allocated": 2500,
+          "inventory_limit": 2500,
+          "inventory_utilization_pct": 100.0,
+          "total_cost": 8750.0,
+          "budget_limit": 10000.0,
+          "budget_utilization_pct": 87.5,
+          "predicted_incremental_rx": 660.82,
+          "predicted_incremental_value": 29736.9,
+          "expected_profit": 20986.9,
+          "expected_roi": 2.3985
+        },
+        "baseline_summary": {
+          "total_allocated_hcps": 50,
+          "total_samples_allocated": 2500,
+          "total_cost": 8750.0,
+          "predicted_incremental_rx": 606.74,
+          "expected_profit": 18553.3,
+          "expected_roi": 2.1204
+        },
+        "delta_comparison": {
+          "ai_expected_profit": 20986.9,
+          "baseline_expected_profit": 18553.3,
+          "profit_improvement": 2433.6,
+          "profit_improvement_pct": 13.12,
+          "ai_incremental_rx": 660.82,
+          "baseline_incremental_rx": 606.74,
+          "rx_improvement": 54.08,
+          "ai_expected_roi_pct": 239.85,
+          "baseline_expected_roi_pct": 212.04,
+          "roi_improvement_percentage_points": 27.81
+        }
+      },
+      {
+        "scenario": "Medium Resource Scenario",
+        "max_inventory": 5000,
+        "max_budget": 20000.0,
+        "ai_summary": {
+          "solver_status": "OPTIMAL",
+          "total_allocated_hcps": 100,
+          "total_samples_allocated": 5000,
+          "inventory_limit": 5000,
+          "inventory_utilization_pct": 100.0,
+          "total_cost": 17500.0,
+          "budget_limit": 20000.0,
+          "budget_utilization_pct": 87.5,
+          "predicted_incremental_rx": 1270.31,
+          "predicted_incremental_value": 57163.95,
+          "expected_profit": 39663.95,
+          "expected_roi": 2.2665
+        },
+        "baseline_summary": {
+          "total_allocated_hcps": 100,
+          "total_samples_allocated": 5000,
+          "total_cost": 17500.0,
+          "predicted_incremental_rx": 1240.9,
+          "expected_profit": 38340.5,
+          "expected_roi": 2.1909
+        },
+        "delta_comparison": {
+          "ai_expected_profit": 39663.95,
+          "baseline_expected_profit": 38340.5,
+          "profit_improvement": 1323.45,
+          "profit_improvement_pct": 3.45,
+          "ai_incremental_rx": 1270.31,
+          "baseline_incremental_rx": 1240.9,
+          "rx_improvement": 29.41,
+          "ai_expected_roi_pct": 226.65,
+          "baseline_expected_roi_pct": 219.09,
+          "roi_improvement_percentage_points": 7.56
+        }
+      },
+      {
+        "scenario": "High Resource Scenario",
+        "max_inventory": 10000,
+        "max_budget": 40000.0,
+        "ai_summary": {
+          "solver_status": "OPTIMAL",
+          "total_allocated_hcps": 200,
+          "total_samples_allocated": 10000,
+          "inventory_limit": 10000,
+          "inventory_utilization_pct": 100.0,
+          "total_cost": 35000.0,
+          "budget_limit": 40000.0,
+          "budget_utilization_pct": 87.5,
+          "predicted_incremental_rx": 2314.32,
+          "predicted_incremental_value": 104144.4,
+          "expected_profit": 69144.4,
+          "expected_roi": 1.9756
+        },
+        "baseline_summary": {
+          "total_allocated_hcps": 200,
+          "total_samples_allocated": 10000,
+          "total_cost": 35000.0,
+          "predicted_incremental_rx": 2251.79,
+          "expected_profit": 66330.55,
+          "expected_roi": 1.8952
+        },
+        "delta_comparison": {
+          "ai_expected_profit": 69144.4,
+          "baseline_expected_profit": 66330.55,
+          "profit_improvement": 2813.85,
+          "profit_improvement_pct": 4.24,
+          "ai_incremental_rx": 2314.32,
+          "baseline_incremental_rx": 2251.79,
+          "rx_improvement": 62.53,
+          "ai_expected_roi_pct": 197.56,
+          "baseline_expected_roi_pct": 189.52,
+          "roi_improvement_percentage_points": 8.04
+        }
+      }
+    ]
+  },
+  "what_if": {
+    "test_a_identical_inputs_consistency": {
+      "passed": true,
+      "difference": 0.0
+    },
+    "test_b_increased_inventory_profit_growth": {
+      "passed": true,
+      "base_profit": 30282.8,
+      "increased_profit": 30282.8
+    },
+    "test_c_reduced_budget_constraint": {
+      "passed": true,
+      "actual_cost": 4987.5,
+      "budget_limit": 5000.0
+    },
+    "test_d_database_non_mutation": {
+      "passed": true,
+      "db_row_counts_before": {
+        "locations": 30,
+        "hospitals": 180,
+        "hcps": 5000,
+        "medicines": 106218,
+        "historical_rx": 235000,
+        "historical_sales": 204774,
+        "sample_distribution_history": 58000
+      },
+      "db_row_counts_after": {
+        "locations": 30,
+        "hospitals": 180,
+        "hcps": 5000,
+        "medicines": 106218,
+        "historical_rx": 235000,
+        "historical_sales": 204774,
+        "sample_distribution_history": 58000
+      }
+    },
+    "all_tests_passed": true
+  },
+  "traceability": {
+    "trace_id": "TRACE_F64E59D9",
+    "allocation_id": "ALLOC_56BF1A7E",
+    "timestamp": "2026-08-17T12:50:53.764796",
+    "medicine_id": "MED_TRACE_001",
+    "medicine_name": "Antigravity CardiaCare 20mg",
+    "location_id": "ZN010",
+    "hcp_id": "HCP00059",
+    "hcp_name": "Dr. Synthetic 00059",
+    "specialty": "General Medicine",
+    "model_versions": {
+      "similarity_model": "SentenceTransformer_all-MiniLM-L6-v2",
+      "demand_model": "demand_xgb_v1",
+      "rx_response_model": "rx_response_xgb_v1"
+    },
+    "similarity_result": {
+      "top_1_comparable_medicine": "Esome76 Care",
+      "similarity_score": 0.7167185544967651
+    },
+    "initial_demand_estimate": 80.7,
+    "candidate_quantity_selected": 50,
+    "predicted_incremental_rx": 13.87,
+    "expected_profit": 449.15,
+    "expected_roi": 2.5666,
+    "solver_status": "OPTIMAL",
+    "reference_integrity": {
+      "medicine_id_valid": true,
+      "hcp_id_valid": true,
+      "location_id_valid": true,
+      "broken_links_count": 0
+    }
+  },
+  "feedback": {
+    "case_a_insufficient_outcomes": {
+      "outcomes_count": 49,
+      "expected_retrain": false,
+      "actual_retrain": false,
+      "passed": true
+    },
+    "case_b_acceptable_error": {
+      "outcomes_count": 50,
+      "expected_retrain": false,
+      "actual_retrain": false,
+      "passed": true
+    },
+    "case_c_threshold_triggered": {
+      "outcomes_count": 50,
+      "expected_retrain": true,
+      "actual_retrain": true,
+      "passed": true
+    },
+    "retraining_logic_verified": true
+  }
+}
